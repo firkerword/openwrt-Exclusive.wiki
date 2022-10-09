@@ -8,7 +8,7 @@ lean固件源码地址：[https://github.com/coolsnowwolf/lede](https://github.c
 
 ## 固件说明：
 
-lean源码版本，内核为***5.4和5.10***版
+lean源码版本，内核为***5.10、***5.15版、***5.19版
 
 自动每3天更新一次，手动不定时更新
 
