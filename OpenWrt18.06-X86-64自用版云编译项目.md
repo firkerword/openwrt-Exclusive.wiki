@@ -18,7 +18,7 @@ lean源码版本，内核为**5.10**、**5.15**、**6.0**
 
 ## 固件下载
 ### 点击[Releases](https://github.com/firkerword/openwrt-Exclusive/releases) 选择最新的版本
-### 或者[Actions](https://github.com/firkerword/openwrt-Exclusive/actions) 选择历史版本
+### 点击[Actions](https://github.com/firkerword/openwrt-Exclusive/actions) 下载历史版本
 ![avatar](https://raw.githubusercontent.com/firkerword/openwrt-Exclusive/main/boc/c.png)
 
 ## 固件截图：
