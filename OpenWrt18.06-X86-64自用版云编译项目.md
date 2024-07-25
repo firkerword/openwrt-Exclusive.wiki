@@ -24,7 +24,7 @@ lean源码版本，内核为**5.15**、**6.6**
 ![avatar](https://raw.githubusercontent.com/firkerword/openwrt-Exclusive/main/boc/c.png)
 
 ## 固件截图：
-### 5.15版
-![avatar](https://raw.githubusercontent.com/firkerword/openwrt-Exclusive/main/boc/c.jpg)
+### 6.6版
+![avatar](https://raw.githubusercontent.com/firkerword/openwrt-Exclusive/main/boc/a1.jpg)
 ## 其他
 联系：[Tg频道订阅](https://t.me/zhinengchaoshenzhe)
